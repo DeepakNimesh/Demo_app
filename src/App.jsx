@@ -13,6 +13,11 @@ const App = () => {
       name:"M S Dhoni",
       role:"WK-Batsman",
       country:"India"
+    },
+    {
+      name:"Rhit Sharma",
+      role:"Batsman",
+      country:"India"
     }
   ]
   return (
